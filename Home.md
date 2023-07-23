@@ -14,3 +14,5 @@
 `
 
 ![image](https://github.com/Edison-cgx/smartedu/assets/140296586/616e8544-a163-49cd-b199-c2502e72f429)
+
+3. 保存，刷新页面，油猴脚本开始工作。
