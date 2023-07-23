@@ -5,7 +5,8 @@
 ![image](https://github.com/Edison-cgx/smartedu/assets/140296586/a3633f66-dea2-45dd-8718-fcd455853210)
 
 2. 双击chunk-vendors-5d017d22.js定位到大概1390行，添加以下几行代码：
-`
+
+`JavaScript
                 if (t.includes("/js/2828.de557597.js")) {
                         let ot = t;
                         t = "https://raw.githubusercontent.com/Edison-cgx/smartedu/main/m_2828.de557597.js";
