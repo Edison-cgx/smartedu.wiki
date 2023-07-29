@@ -11,19 +11,23 @@
 ![image](https://github.com/Edison-cgx/smartedu/assets/140296586/baa2fa80-b247-47ed-b9b8-e65895d9cc58)
 
 ---
-### 4. 定位到大概1390行
+### 4. 定位到大概1390行（注意看文件名左边，会出现前面提到的**紫色小圆点**）
 ![image](https://github.com/Edison-cgx/smartedu/assets/140296586/7d06e912-1f3e-4c1e-a152-88971e221f7e)
 
 ---
-### 5. 添加以下几行代码：
+### 5. 添加以下几行代码，特别注意t== "是你步骤1中复制的链接地址，你的地址很可能和我不一样"：
+- 再说一次：你的地址很可能和我不一样，务必改成步骤1中的地址！
+- 改完后如果网页加载出错，请效仿我的【fix.js】文件，把步骤1中的两个检测函数屏蔽了：be（倍速检测）、e（后台检测），可搜索console.log，我已经打好标记了。再把改完后的文件上传到GitHub或者什么地方，再改一下t。
 `            if (t == "https://teacher.ykt.eduyun.cn/js/7914.aaaabdf5.js") {
                 let ot = t;
-                t = "https://raw.githubusercontent.com/Edison-cgx/smartedu/main/m_2828.de557597.js";
-                console.log(\`偷梁换柱[${ot}]==>[${t}]\`);
+                t = "https://raw.githubusercontent.com/Edison-cgx/smartedu/main/fix.js";
+                console.log("偷梁换柱");
             }
 `
-
-![image](https://github.com/Edison-cgx/smartedu/assets/140296586/616e8544-a163-49cd-b199-c2502e72f429)
+![image](https://github.com/Edison-cgx/smartedu/assets/140296586/d066abd2-4c96-4e35-a1be-1861be838ea7)
 
 ---
-### 3. 保存，刷新页面，油猴脚本开始工作。
+### 6. 保存，刷新页面，油猴脚本开始工作，此时可以倍速、后台播放。
+
+---
+### 7. 出现问题，请仔细检测上述步骤，特别是步骤5！！！
