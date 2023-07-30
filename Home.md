@@ -17,7 +17,9 @@
 ---
 ### 5. 添加以下几行代码，特别注意t== "是你步骤1中复制的链接地址，你的地址很可能和我不一样"：
 - 再说一次：你的地址很可能和我不一样，务必改成**步骤1**中的地址！
-- 代码如下，复制后务必**务必**改成**步骤1**中，你右键复制的地址！
+- 再说两次：复制后务必**务必**改成**步骤1**中，你右键复制的地址！
+- 再说三次：是你**步骤1**中复制的地址，很可能和我**不一样**，今天和明天也可能**不同**（网站可能更新了）
+- **代码如下：**
 
 `            if (t == "https://teacher.ykt.eduyun.cn/js/7914.aaaabdf5.js") {
                 let ot = t;
@@ -32,7 +34,7 @@
 
 ---
 ### 7. 出现问题，请仔细检测上述步骤，特别是步骤5！！！
-- 改完后如果网页加载出错，请效仿我的【[fix.js](https://github.com/Edison-cgx/smartedu/blob/08b83ee6e36d50baef88aecffd822f1ab06c9b62/fix.js)】文件，把步骤1中的两个检测函数屏蔽了：be（倍速检测）、e（后台检测），可搜索console.log，我已经打好标记了。再把改完后的文件上传到**GitHub**、[码云](https://gitee.com/)（这个好，国产的，文件加载快，我是为了避免查水表才用github的）或者什么地方，再把t改为你upload的URL，大概步骤如下：
+- 改完后如果网页加载出错，请效仿我的【[fix.js](https://github.com/Edison-cgx/smartedu/blob/08b83ee6e36d50baef88aecffd822f1ab06c9b62/fix.js)】文件，把步骤1中的两个检测函数屏蔽了：be（倍速检测）、e（后台检测），可搜索console.log，我已经打好标记了。再把改完后的文件上传到[GitHub](https://github.com/)、[码云](https://gitee.com/)（这个好，国产的，文件加载快，我是为了避免查水表才用github的）或者什么地方，再把t改为你upload的URL，大概步骤如下：
 > 1. 下载步骤1中的js文件
 > 2. 格式化方便编辑 https://www.qianbo.com.cn/Tool/Beautify/Js-Formatter.html
 > 3. 屏蔽检测函数，然后上传github
